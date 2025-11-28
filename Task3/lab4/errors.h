@@ -1,0 +1,14 @@
+#ifndef ERRORS_H
+#define ERRORS_H
+
+typedef enum {
+    OK = 0,
+    ERROR_NULL_POINTER,
+    ERROR_INVALID_INPUT,
+    ERROR_OUT_OF_MEMORY,
+    ERROR_FILE_NOT_FOUND,
+    ERROR_INVALID_FORMAT,
+    ERROR_CAPACITY_EXCEEDED
+} Error;
+
+#endif

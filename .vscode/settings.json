@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "overprint.h": "c",
+        "limits.h": "c",
+        "bit_conversion.h": "c",
+        "cstdlib": "c"
+    }
+}

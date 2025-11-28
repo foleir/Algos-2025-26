@@ -1,0 +1,5 @@
+1 Smith John Michael 15 3 1985 M 2500.50
+2 Johnson Mary Ann 22 7 1990 W 3200.75
+3 Brown Robert James 10 11 1978 M 4100.25
+4 Davis Sarah 5 9 1995 W 2800.00
+5 Wilson David Lee 18 12 1982 M 3500.50

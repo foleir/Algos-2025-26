@@ -1,0 +1,10 @@
+[1]
+A = 2 | A=2 | Assignment
+[2]
+B = 3 | A=2, B=3 | Assignment
+[3]
+C =         A +     B * 2  | A=2, B=3, C=8 | Arithmetic operation
+[4]
+D = C ^ B  | A=2, B=3, C=8, D=512 | Arithmetic operation
+[5]
+print(D) | A=2, B=3, C=8, D=512 | Print D
